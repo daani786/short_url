@@ -1,0 +1,19 @@
+{
+  "name": "short_url",
+  "version": "1.0.0",
+  "description": "short url app based on express js and mongo db",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon -L index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.2.2",
+    "nanoid": "^5.1.6",
+    "nodemon": "^3.1.14"
+  }
+}
