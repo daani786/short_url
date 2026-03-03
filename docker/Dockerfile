@@ -17,8 +17,8 @@ COPY --from=app_folder . .
 EXPOSE 8000
 
 # Define the command to run the application
-# CMD ["npm", "start"]
+CMD ["npm", "start"]
 
 
-ENTRYPOINT ["tail"]
-CMD ["-f", "/dev/null"]
+# ENTRYPOINT ["tail"]
+# CMD ["-f", "/dev/null"]

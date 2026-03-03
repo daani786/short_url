@@ -1,5 +1,5 @@
 services:
-  express:
+  short_url:
     container_name: short_url
     restart: always
     build:
@@ -16,7 +16,7 @@ services:
       - short_url_node_modules:/short_url/node_modules
     environment:
       NODE_ENV: development
-      MONGODB_URL: mongodb://root:1234@mongo-db:27017/express_api
+      # MONGODB_URL: mongodb://root:1234@mongo-db:27017/short_url
       # Nginx-proxy reads this to route traffic
       VIRTUAL_HOST: short_url.local
       VIRTUAL_PORT: 8000
